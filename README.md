@@ -12,6 +12,12 @@ Hands-on project in which I designed, trained, evaluated and step-by-step improv
 
 Airplane and ship are dropped. From the 50,000 training images, 15,000 / 5,000 / 5,000 are used for train / validation / test (`random_split`, seed 42).
 
+## Architecture
+
+![CIFAR-10 Image Classification with CNNs architecture](docs/architecture.png)
+
+A 5-class, imbalanced CIFAR-10 task: train, diagnose and improve convolutional networks in PyTorch.
+
 ## Skills practised
 
 - **Data preparation:** `torchvision.datasets`, class regrouping with a label map, reproducible `random_split`
